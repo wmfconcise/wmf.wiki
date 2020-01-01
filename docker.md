@@ -1,3 +1,17 @@
+
+### 查看容器
+    docker ps [OPTIONS]
+    列出所有容器：docker ps -a
+
+### 删除容器
+    docker rm [OPTIONS] CONTAINER [CONTAINER...]
+    删除全部：docker rm $(docker ps -a -q)
+
+### 停止、启动、杀死一个容器
+    docker stop <CONTAINER_NAME or ID>
+    docker start <CONTAINER_NAME or ID>
+    docker kill <CONTAINER_NAME or ID>
+
 ### 镜像删除
     docker rmi [image]
     或
